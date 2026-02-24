@@ -1,0 +1,11 @@
+build:
+  id: 101
+  version: 1.2.3
+  name: "Native Default Development-Build"
+  type: "Native Default Development-Build"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
